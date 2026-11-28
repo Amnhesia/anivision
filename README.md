@@ -9,9 +9,9 @@
 
 App de anime para Android con sub y latino, descargas para ver sin internet y avisos de estrenos.
 
-[![Última versión](https://img.shields.io/github/v/release/Amnhesia/anivision?label=versi%C3%B3n&color=2f81f7&style=for-the-badge)](https://github.com/Amnhesia/anivision/releases/latest)
-[![Descargas](https://img.shields.io/github/downloads/Amnhesia/anivision/total?label=descargas&color=2ea043&style=for-the-badge)](https://github.com/Amnhesia/anivision/releases)
-[![Actualizada](https://img.shields.io/github/release-date/Amnhesia/anivision?label=actualizada&color=8957e5&style=for-the-badge)](https://github.com/Amnhesia/anivision/releases/latest)
+[![Última versión](https://img.shields.io/github/v/release/Amnhesia/anivision?include_prereleases&label=versi%C3%B3n&color=2f81f7&style=for-the-badge)](https://github.com/Amnhesia/anivision/releases)
+[![Descargas](https://img.shields.io/endpoint?url=https%3A%2F%2Fdxnqpwwmpbcrhrfvduml.supabase.co%2Ffunctions%2Fv1%2Fdownloads-badge&style=for-the-badge)](https://github.com/Amnhesia/anivision/releases)
+[![Actualizada](https://img.shields.io/github/release-date-pre/Amnhesia/anivision?label=actualizada&color=8957e5&style=for-the-badge)](https://github.com/Amnhesia/anivision/releases)
 
 [![Android 7+](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white)](#instalar)
 [![Web](https://img.shields.io/website?url=https%3A%2F%2Fanivision.lat&label=anivision.lat&up_message=en%20l%C3%ADnea&down_message=en%20mantenimiento)](https://anivision.lat)
@@ -57,7 +57,7 @@ Las cuentas nuevas reciben **3 días de Premium gratis** y **10 saltos de anunci
 
 ## Instalar
 
-1. Descarga el archivo **.apk** desde [anivision.lat/descargar](https://anivision.lat/descargar) o desde la [última versión](https://github.com/Amnhesia/anivision/releases/latest).
+1. Descarga el archivo **.apk** desde [anivision.lat/descargar](https://anivision.lat/descargar) o desde [Releases](https://github.com/Amnhesia/anivision/releases).
 2. Ábrelo en tu teléfono. Si Android lo pide, permite **instalar apps desconocidas** para tu navegador o administrador de archivos.
 3. Si aparece un aviso de Google Play Protect, toca **Más detalles > Instalar de todos modos**. La app no se publica en Play Store, por eso Android no la reconoce.
 
