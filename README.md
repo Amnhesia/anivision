@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/logo-dark.png">
-  <img src=".github/logo-light.png" alt="ANIVISION" width="220">
-</picture>
+<a href="https://anivision.lat">
+  <img src=".github/portada.jpg" alt="ANIVISION: tu anime, en español, cuando quieras. Nivi, la mascota, saluda." width="100%">
+</a>
 
 ### Tu anime, en español, cuando quieras
 
-App de anime para Android con sub y latino, descargas para ver sin internet y avisos de estrenos.
+App de anime para Android, y también en la web. Sigue en el minuto exacto, míralo en sala con tus amigos y descárgalo para ver sin internet.
 
 [![Última versión](https://img.shields.io/github/v/release/Amnhesia/anivision?include_prereleases&label=versi%C3%B3n&color=2f81f7&style=for-the-badge)](https://github.com/Amnhesia/anivision/releases)
 [![Descargas](https://img.shields.io/endpoint?url=https%3A%2F%2Fdxnqpwwmpbcrhrfvduml.supabase.co%2Ffunctions%2Fv1%2Fdownloads-badge&style=for-the-badge)](https://github.com/Amnhesia/anivision/releases)
@@ -33,13 +32,23 @@ App de anime para Android con sub y latino, descargas para ver sin internet y av
 
 ## Qué ofrece
 
+<div align="center">
+<img src=".github/funciones.jpg" alt="Nivi muestra seis funciones: seguir donde quedaste, ver con amigos, encontrar un anime, saltar opening y ending, juegos con premios y ver sin internet." width="100%">
+</div>
+
 | | |
 |---|---|
 | **Sub y latino** | Cambia de idioma en cada episodio cuando hay doblaje disponible. |
+| **Ver en grupo** | Crea una sala, comparte el código y todos ven el mismo segundo, con chat y reacciones. |
+| **¿Qué anime es?** | Encuentra un anime sin saber el nombre: con una captura, describiéndolo o respondiendo preguntas. |
+| **Saltar opening y ending** | Con un toque, o solos si lo activas en Ajustes. Funciona en los episodios que tienen sus tiempos marcados. |
 | **Sin internet** | Descarga episodios o temporadas completas, en la calidad que elijas. |
 | **Avisos de estrenos** | Activa la campanita de un anime y recibe una notificación con cada episodio nuevo. |
 | **Sigue donde lo dejaste** | Tu progreso se guarda en tu cuenta y se sincroniza entre la app y la web. |
 | **Reproductor completo** | Velocidad, repetir, segundo plano, ventana flotante, capturas, bloqueo de pantalla y gestos de brillo y volumen. |
+| **Trae tu lista** | Importa tus animes desde AniList o MyAnimeList. |
+| **Tu resumen anime** | Tus horas, géneros favoritos y lo que más viste, en una tarjeta para compartir. |
+| **Juegos de temporada** | En fechas especiales, juega y gana puntos, días de Premium y artículos. Necesitas una cuenta. |
 | **Enviar a la TV** | Mira en tu televisor con Chromecast. |
 | **Listas y comunidad** | Favoritos, viendo, terminados, valoraciones y comentarios por episodio. |
 | **Temas de color** | Grafito, Oscuro y Claro para todos; más de 20 temas con Premium. |
@@ -55,6 +64,8 @@ Opcional, para apoyar el proyecto:
 
 Las cuentas nuevas reciben **3 días de Premium gratis** y **10 saltos de anuncio**. También puedes ganar saltos viendo anuncios desde la app.
 
+**Invita y ganan los dos:** tu amigo recibe 3 días de Premium al entrar con tu código en sus primeros 7 días. Tú ganas otros 3 días cuando vea su primer episodio.
+
 ## Instalar
 
 1. Descarga el archivo **.apk** desde [anivision.lat/descargar](https://anivision.lat/descargar) o desde [Releases](https://github.com/Amnhesia/anivision/releases).
@@ -66,8 +77,6 @@ Las cuentas nuevas reciben **3 días de Premium gratis** y **10 saltos de anunci
 ## Actualizaciones
 
 La app avisa sola cuando hay una versión nueva y se actualiza sin salir de ella. Las notas de cada versión están en [Releases](https://github.com/Amnhesia/anivision/releases).
-
-
 
 ## Requisitos
 
